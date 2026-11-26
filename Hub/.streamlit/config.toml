@@ -1,0 +1,30 @@
+# The Hub's own port. Must stay clear of every bookmaker's port in
+# config.py (Sky 8501, Lotus 8502, Diamond 8504) - `streamlit run
+# hub_app.py` with no flags used to fall back to Streamlit's default of
+# 8501, which collided head-on with the Sky card the moment it started its
+# own board.
+[server]
+port = 8500
+
+# A deliberate dark palette instead of Streamlit's stock default (which reads
+# as flat black-on-black with no accent) - plus a slightly larger base size
+# so the whole app, not just individual elements, reads bigger.
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#111827"
+secondaryBackgroundColor = "#1A2333"
+textColor = "#E7EBF3"
+borderColor = "#2A3341"
+greenColor = "#22C55E"
+redColor = "#EF4444"
+baseFontSize = 23
+headingFontSizes = ["50px", "30px", "25px", "21px", "19px", "18px"]
+# The Advanced logs panel is the one place dense, column-aligned monospace
+# text needs to fit a narrow card without wrapping - kept independent of
+# baseFontSize (which would make it as large as the surrounding UI and force
+# every log line to wrap) via its own token.
+codeFontSize = "13px"
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true

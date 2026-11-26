@@ -1,0 +1,9 @@
+# Diamond-IM runtime dependencies
+# Install:  python -m pip install -r requirements.txt
+#           python -m playwright install chromium
+
+playwright>=1.49
+playwright-stealth>=2.0.0   # evades JS-visible automation fingerprints - site's WAF blocks plain Playwright
+plotly>=6.0
+kaleido>=1.0
+streamlit>=1.37        # 1.37 introduced st.fragment

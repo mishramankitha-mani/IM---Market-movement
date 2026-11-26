@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+venv/
+.venv/
+credentials.json
+service-account.json
+*.pem
+*.key

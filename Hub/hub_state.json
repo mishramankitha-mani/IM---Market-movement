@@ -1,0 +1,17 @@
+{
+  "recordings_folder": "C:\\Users\\integ\\OneDrive\\Documents\\Live Betting Recordings",
+  "cards": {
+    "sky": {
+      "output_folder": "C:/Users/integ/Downloads/new match",
+      "folder_name": "WCL26 M07 (Sky)"
+    },
+    "lotus": {
+      "output_folder": "C:/Users/integ/Downloads/new match",
+      "folder_name": "WCL26 M07 (Lotus)"
+    },
+    "diamond": {
+      "output_folder": "C:\\Users\\integ\\OneDrive\\Documents\\Live Betting Recordings",
+      "folder_name": "WCL26 M07 (Dim)"
+    }
+  }
+}

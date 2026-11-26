@@ -1,0 +1,29 @@
+# Consolidated runtime dependencies for the whole IM-3GPH suite (Hub,
+# Sky-IM, Lotus-IM, Diamond-IM) - one shared environment (IMcric) instead of
+# each project's own venv. Built by cross-checking every project's own
+# requirements.txt against its actual `import` statements, not just copied.
+#
+# Install:
+#   IMcric\Scripts\pip install -r requirements.txt
+#   IMcric\Scripts\python -m playwright install chromium
+#   IMcric\Scripts\python -m playwright install chrome
+#
+# (Diamond-IM's browser launch uses channel="chrome" - the real, locally
+# installed Google Chrome, not just Playwright's bundled Chromium - to get
+# past this site's Cloudflare/WAF. `playwright install chrome` registers
+# Playwright's channel resolution for it; if Chrome is already installed as
+# a normal desktop app, that install step is usually a no-op.)
+
+streamlit>=1.60          # st.fragment (1.37+), used by Hub + all three boards
+keyring>=25.0            # Hub + Lotus-IM: credential storage (Windows Credential Manager)
+
+playwright>=1.61         # Sky-IM, Lotus-IM, Diamond-IM: browser automation
+playwright-stealth>=2.0.0  # Diamond-IM: evades JS-visible automation fingerprints
+
+plotly>=6.0               # Sky-IM, Lotus-IM, Diamond-IM: chart rendering
+kaleido>=1.0              # Sky-IM, Lotus-IM, Diamond-IM: PNG export for archived charts
+
+pandas>=2.2                # Lotus-IM: CSV/archive handling
+requests==2.34.2           # Lotus-IM: REST polling (score/odds/order-settings APIs)
+
+httpx[http2]>=0.28         # Sky-IM: reserved for a planned direct-API fast path (not yet wired up)

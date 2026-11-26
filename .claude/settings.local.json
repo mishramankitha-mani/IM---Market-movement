@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile config.py browser_engine.py main.py)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(rm -rf __pycache__)",
+      "Bash(python -m py_compile hub_app.py config.py)",
+      "Bash(python -m py_compile hub_app.py)",
+      "Bash(python -m py_compile browser_engine.py)",
+      "Bash(python -m py_compile ticker.py config.py)",
+      "Bash(python -m py_compile main.py)",
+      "Bash(python -m py_compile config.py)",
+      "Bash(\"/c/Users/integ/OneDrive/Desktop/july 2026/charts/Scripts/python.exe\" -m py_compile browser_engine.py)",
+      "Bash(echo \"compile exit: $?\")",
+      "Bash('/c/Users/integ/OneDrive/Desktop/july 2026/charts/Scripts/python.exe' -c ' *)",
+      "Bash(\"/c/Users/integ/OneDrive/Desktop/july 2026/charts/Scripts/python.exe\" -m py_compile extractors/fancy_markets.py)",
+      "Bash(rm -rf __pycache__ extractors/__pycache__)",
+      "Bash(\"/c/Users/integ/OneDrive/Desktop/july 2026/charts/Scripts/python.exe\" -m py_compile main.py store.py)",
+      "Bash(\"/c/Users/integ/OneDrive/Desktop/july 2026/charts/Scripts/python.exe\" -m py_compile main.py)"
+    ]
+  }
+}

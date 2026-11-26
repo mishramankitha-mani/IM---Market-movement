@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+
+# Runtime/live state - regenerated on every run, not source
+board.log
+current_match.json
+session_dump.json
+over_progress.json
+raw_odds.json
+raw_score.json
+live_match.db
+live_match.db-shm
+live_match.db-wal
+live_single_over.csv
+live_big_over.csv
+live_batsman.csv
+
+# Per-match scraped output - data, not code
+charts_archive/
+dump/
+*.csv
+
+# Credentials / local browser session - never commit
+browser_profile/
+.env

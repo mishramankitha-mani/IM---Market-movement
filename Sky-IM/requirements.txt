@@ -1,0 +1,10 @@
+# Sky-IM runtime dependencies
+# Install:  python -m pip install -r requirements.txt
+#           python -m playwright install chromium
+
+playwright>=1.49
+pandas>=2.2
+plotly>=6.0
+kaleido>=1.0
+streamlit>=1.37        # 1.37 introduced st.fragment; 1.60 adds parallel=True
+httpx[http2]>=0.28     # reserved for the phase-2 direct-API fast path

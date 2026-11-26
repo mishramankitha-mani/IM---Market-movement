@@ -1,0 +1,25 @@
+# Session credentials - these are live auth material.
+# Note: this project sits in a OneDrive-synced folder, so these files are
+# already being copied to the cloud. Consider moving the project outside
+# OneDrive, or excluding it from sync.
+browser_session.json
+session_cookie.txt
+
+# Live run artefacts
+live_match.db
+live_match.db-wal
+live_match.db-shm
+live_batsman.csv
+live_single_over.csv
+live_big_over.csv
+current_match.json
+debug_latest_fancy.json
+board.log
+charts_archive/
+
+__pycache__/
+*.pyc
+.venv/
+.skyim.lock
+.env
+browser_profile/

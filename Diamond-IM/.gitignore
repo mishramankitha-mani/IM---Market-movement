@@ -1,0 +1,18 @@
+# Live run artefacts
+live_match.db
+live_match.db-wal
+live_match.db-shm
+live_batsman.csv
+live_single_over.csv
+live_mid_over.csv
+live_big_over.csv
+current_match.json
+board.log
+charts_archive/
+
+__pycache__/
+*.pyc
+.venv/
+.diamondim.lock
+.env
+browser_profile/
